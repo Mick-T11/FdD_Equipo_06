@@ -64,7 +64,6 @@ La problemática no se enfoca de momento en una solución terminada, sino en com
 |<img src="/Recursos/Imágenes/elio.png" width="90"/>|**Elio Mauro Melgarejo Rosario**|Responsable de investigación|Gestión de procesos, desarrollo de diseño, apps y videojuegos|
 |<img src="/Recursos/Imágenes/mickele.jpeg" width="90"/>|**Mickele Carlos Torres Velazco**|Diseñador/a|Diseño de prototipos, programar|
 |<img src="/Recursos/Imágenes/foto_paul.png" width="90"/>|**Paul Nole Pazos**|Encargado/a de documentación|Me gustan los videojuegos y programar|
-|<img src="/Recursos/Imágenes/Fabio.jpeg" width="90"/>|**Fabio Calcina Flores**|Programador/a - Modelador/a|Me gusta programar en Python y resolver problemas|
 
 \---
 
