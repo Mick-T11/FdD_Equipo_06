@@ -12,7 +12,7 @@ Ingeniería Informática / Industrial · 2026-2
 
 ---
 
-<img src="Recursos/Im%C3%A1genes/imagen%20grupal.jpeg" alt="Fotografía del Equipo 06 de Fundamentos de Diseño" width="720">
+<img src="fotogrupo.jpeg" alt="Fotografía del Equipo 06 de Fundamentos de Diseño" width="720">
 
 *Diseñamos, documentamos y construimos un prototipo académico de pulsera.*
 
@@ -86,11 +86,10 @@ El aprendizaje automático se plantea a partir de **registros etiquetados**. Los
 
 | | Integrante | Responsabilidad | Intereses |
 | :---: | :--- | :--- | :--- |
-| <img src="Recursos/Im%C3%A1genes/lider.jpeg" alt="Kevin Canchari Condori" width="80"> | **Kevin Canchari Condori** | Líder del equipo | Procesos industriales y ciencia de datos |
-| <img src="Recursos/Im%C3%A1genes/elio.png" alt="Elio Mauro Melgarejo Rosario" width="80"> | **Elio Mauro Melgarejo Rosario** | Responsable de investigación | Gestión de procesos, diseño, apps y videojuegos |
-| <img src="Recursos/Im%C3%A1genes/mickele.jpeg" alt="Mickele Carlos Torres Velazco" width="80"> | **Mickele Carlos Torres Velazco** | Diseño del prototipo | Diseño de prototipos y programación |
-| <img src="Recursos/Im%C3%A1genes/foto_paul.png" alt="Paul Nole Pazos" width="80"> | **Paul Nole Pazos** | Documentación | Videojuegos y programación |
-
+| <img src="kevin.jpeg" alt="Kevin Canchari Condori" width="80"> | **Kevin Canchari Condori** | Líder del equipo | Procesos industriales y ciencia de datos |
+| <img src="elio.jpeg" alt="Elio Mauro Melgarejo Rosario" width="80"> | **Elio Mauro Melgarejo Rosario** | Responsable de investigación | Gestión de procesos, diseño, apps y videojuegos |
+| <img src="mick.jpeg" alt="Mickele Carlos Torres Velazco" width="80"> | **Mickele Carlos Torres Velazco** | Diseño del prototipo | Diseño de prototipos y programación |
+| <img src="pol.jpeg" alt="Paul Nole Pazos" width="80"> | **Paul Nole Pazos** | Documentación | Videojuegos y programación |
 ## Diseño con impacto
 
 Somos estudiantes de Ingeniería Informática e Industrial y aplicamos la metodología de diseño para desarrollar una solución con enfoque social y tecnológico. Estos son los ODS que orientan el proyecto:
