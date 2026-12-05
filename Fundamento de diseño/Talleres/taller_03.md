@@ -7,7 +7,7 @@
 ### PATENTE 1: Sistema de monitorización fisiológica
 Esta patente describe un sistema de monitorización cardíaca desarrollado por iRhythm Technologies. Emplea un dispositivo portátil que el paciente lleva consigo para capturar y registrar continuamente la actividad fisiológica del corazón. Posteriormente, el sistema procesa dicha información, extrae características clave de los datos registrados y los analiza para facilitar el diagnóstico clínico de afecciones cardíacas mediante el uso de tecnología médica remota. ([1](#referencia-1))
 
-![Figuras 3 y 4 de la patente: parche portátil de monitorización con unidad electrónica desmontable](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225749.png)  
+![Figuras 3 y 4 de la patente: parche portátil de monitorización con unidad electrónica desmontable](../../Recursos/Patentes/Captura%20de%20pantalla%202026-09-02%20225749.png)\
 *Figura 1. Figuras 3 y 4 de la patente: parche portátil de monitorización con unidad electrónica desmontable. Fuente: [Google Patents](https://patents.google.com/patent/US9717432B2/en)*
 
 ---
@@ -15,7 +15,7 @@ Esta patente describe un sistema de monitorización cardíaca desarrollado por i
 ### PATENTE 2: Dispositivo y método para monitorizar la frecuencia e intensidad del temblor de la mano
 Esta patente presenta un dispositivo portátil que usa un acelerómetro y un giroscopio para medir la frecuencia e intensidad de los temblores de la mano. Mediante el procesamiento de las señales obtenidas, permite monitorear de forma más objetiva trastornos como el Parkinson y el temblor esencial. Se relaciona con el ODS 3: Salud y bienestar porque contribuye al seguimiento de enfermedades crónicas y puede mejorar la atención médica de los pacientes. ([2](#referencia-2))
 
-![Ficha oficial de la patente CN113616194B](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225800.png)  
+![Ficha oficial de la patente CN113616194B](../../Recursos/Patentes/Captura%20de%20pantalla%202026-09-02%20225800.png)\
 *Figura 2. Ficha oficial de la patente CN113616194B, con resumen, clasificación y estado del registro. Fuente: [Google Patents](https://patents.google.com/patent/CN113616194B/en)*
 
 ---
@@ -23,7 +23,7 @@ Esta patente presenta un dispositivo portátil que usa un acelerómetro y un gir
 ### PATENTE 3: Sistemas y métodos de estimulación nerviosa periférica para tratar el temblor
 Esta patente describe un dispositivo portátil que detecta el temblor mediante sensores y aplica estimulación eléctrica en los nervios periféricos para reducirlo. Puede conectarse a celulares, relojes inteligentes o plataformas en la nube para registrar datos y facilitar el seguimiento médico. Se relaciona con el ODS 3: Salud y bienestar porque contribuye al tratamiento no invasivo y al control de trastornos como el Parkinson y el temblor esencial. ([3](#referencia-3))
 
-![FIG. 10 de la patente: banda con electrodos, unidad terapéutica, estación base de carga y transferencia de datos, nube y portal web del médico](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225812.png)  
+![FIG. 10 de la patente: banda con electrodos, unidad terapéutica, estación base de carga y transferencia de datos, nube y portal web del médico](../../Recursos/Patentes/Captura%20de%20pantalla%202026-09-02%20225812.png)\
 *Figura 3. FIG. 10 de la patente: banda con electrodos, unidad terapéutica, estación base de carga y transferencia de datos, nube y portal web del médico. Fuente: [Google Patents](https://patents.google.com/patent/US10765856B2/en)*
 
 
@@ -42,7 +42,7 @@ Esta patente describe un dispositivo portátil que detecta el temblor mediante s
 ### Tesis 1: Detección automática de síntomas motores asociados a la enfermedad de Parkinson mediante relojes y teléfonos móviles inteligentes aplicando técnicas de inteligencia artificial
 En esta tesis nos informa como la enfermedad de Parkinson (EP) que es una enfermedad neurológica degenerativa de los centros nerviosos del cerebro que son responsables del control del movimiento afectan a varias personas. Con la utilización de herramientas tecnológicas puede ayudar a mejorar el conocimiento de esta enfermedad y pueden servir para el desarrollo de biomarcadores digitales que permitan analizar objetivamente la progresión de la EP. Esta tesis se enfoca en desarrollar, implementar y evaluar la capacidad de un sistema para el análisis de la competencia motora basado en una metodología que emplea una batería de ejercicios estandarizados que son realizados por un grupo de pacientes con EP. ([4](#referencia-4))
 
-![Protocolo experimental con reloj inteligente y aplicación móvil que guía los ejercicios estandarizados](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225827.png)  
+![Protocolo experimental con reloj inteligente y aplicación móvil que guía los ejercicios estandarizados](../../Recursos/Tesis%20de%20apoyo/Captura%20de%20pantalla%202026-09-02%20225827.png)\
 *Figura 4. Protocolo experimental con reloj inteligente y aplicación móvil que guía los ejercicios estandarizados. Fuente: Sigcha et al., Sensors, vía [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7794726/)*
 
 ---
@@ -50,7 +50,7 @@ En esta tesis nos informa como la enfermedad de Parkinson (EP) que es una enferm
 ### Tesis 2: Implementación de un sistema de monitoreo basado en un sensor inercial para la evaluación cuantitativa del temblor de mano en pacientes con la enfermedad de Parkinson
 En esta tesis nos informan sobre el diagnóstico clínico de la enfermedad de Parkinson basada en la escala MDS UPDRS, cuya aplicación depende de la valoración subjetiva del neurólogo y limita su alcance en poblaciones con escaso acceso a especialistas. Esta tesis implementa un sistema de monitoreo basado en un sensor inercial MPU-6050, diseñado para cuantificar de manera objetiva el temblor en reposo, postural y durante el golpeteo de dedos. ([5](#referencia-5))
 
-![Módulo GY-521 con el sensor inercial MPU-6050 empleado en el sistema de monitoreo](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225837.png)  
+![Módulo GY-521 con el sensor inercial MPU-6050 empleado en el sistema de monitoreo](../../Recursos/Tesis%20de%20apoyo/Captura%20de%20pantalla%202026-09-02%20225837.png)\
 *Figura 5. Módulo GY-521 con el sensor inercial MPU-6050 (acelerómetro y giroscopio de 3 ejes) empleado en el sistema de monitoreo. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GY-521_MPU-6050_Module_3_Axis_Gyroscope_%2B_Accelerometer_0487.jpg)*
 
 ---
@@ -58,7 +58,7 @@ En esta tesis nos informan sobre el diagnóstico clínico de la enfermedad de Pa
 ### Tesis 3: Medición del temblor de los miembros superiores del cuerpo utilizando sistemas de rastreo ópticos portátiles
 Esta tesis tiene como finalidad la medición del temblor de fatiga muscular en sujetos sanos mediante una prueba postular utilizando el sistema de rastreo óptico Leap Motion, el uso del spline para el muestreo uniforme y de la obtención de la densidad espectral de potencia (DEP) con la transformada rápida de Fourier (FFT por sus siglas en inglés). ([6](#referencia-6))
 
-![Leap Motion Controller, sistema de rastreo óptico portátil utilizado para registrar el movimiento de las manos](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225846.png)  
+![Leap Motion Controller, sistema de rastreo óptico portátil utilizado para registrar el movimiento de las manos](../../Recursos/Tesis%20de%20apoyo/Captura%20de%20pantalla%202026-09-02%20225846.png)\
 *Figura 6. Leap Motion Controller, sistema de rastreo óptico portátil utilizado para registrar el movimiento de las manos. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leap_Motion_Controller.JPG)*
 
 
@@ -78,7 +78,7 @@ Esta tesis tiene como finalidad la medición del temblor de fatiga muscular en s
 ### Cala kIQ
 Es una pulsera creada por Cala Health que ayuda a personas que presentan temblores en las manos. El dispositivo se coloca en la muñeca y utiliza estimulación para ayudar a disminuir el temblor. Este producto se relaciona con nuestro proyecto porque también buscamos desarrollar una pulsera que trabaje con los temblores de la mano, pero en nuestro caso queremos detectarlos y mostrar información sobre ellos en una pantalla, sin aplicar ningún tratamiento. ([7](#referencia-7))
 
-![Pulsera de neuroestimulación Cala kIQ con pantalla, botones de control y electrodos en la banda](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225853.png)  
+![Pulsera de neuroestimulación Cala kIQ con pantalla, botones de control y electrodos en la banda](../../Recursos/Productos%20comerciales/Captura%20de%20pantalla%202026-09-02%20225853.png)\
 *Figura 7. Pulsera de neuroestimulación Cala kIQ con pantalla, botones de control y electrodos en la banda. Fuente: [Wearable Technologies](https://wearable-technologies.com/news/july-2026-cala-kiq-plus---wearable-neurostimulation-for-tremor-control)*
 
 ---
@@ -86,7 +86,7 @@ Es una pulsera creada por Cala Health que ayuda a personas que presentan temblor
 ### VILIM Ball
 Es un dispositivo que se sostiene con la mano y sirve para analizar el temblor del usuario. Luego utiliza vibraciones para ayudar a reducirlo por un tiempo. Se relaciona con nuestro proyecto porque ambos buscan trabajar con el temblor de la mano, aunque nuestro dispositivo será una pulsera que utilizará sensores para detectar el movimiento y mostrar el nivel de temblor. ([8](#referencia-8))
 
-![VILIM Ball sostenida por una usuaria durante una sesión de terapia vibratoria](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225901.png)  
+![VILIM Ball sostenida por una usuaria durante una sesión de terapia vibratoria](../../Recursos/Productos%20comerciales/Captura%20de%20pantalla%202026-09-02%20225901.png)\
 *Figura 8. VILIM Ball sostenida por una usuaria durante una sesión de terapia vibratoria. Fuente: [HealthPort](https://healthport.com.au/product/vilim-ball-to-reduce-hand-tremor/)*
 
 ---
@@ -94,7 +94,7 @@ Es un dispositivo que se sostiene con la mano y sirve para analizar el temblor d
 ### Encora X1
 Es un dispositivo que se coloca en la muñeca y está diseñado para ayudar a personas que tienen temblor esencial. Utiliza estimulación mecánica para ayudar a disminuir el temblor. Se relaciona con nuestro proyecto porque también es un dispositivo para la muñeca relacionado con los temblores, pero nuestra propuesta estará enfocada en monitorearlos y mostrar los resultados al usuario, buscando que sea un dispositivo sencillo y de bajo costo. ([9](#referencia-9))
 
-![Encora X1 colocado en la muñeca durante una actividad cotidiana](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225908.png)  
+![Encora X1 colocado en la muñeca durante una actividad cotidiana](../../Recursos/Productos%20comerciales/Captura%20de%20pantalla%202026-09-02%20225908.png)\
 *Figura 9. Encora X1 colocado en la muñeca durante una actividad cotidiana. Fuente: [Encora Therapeutics](https://www.encoratherapeutics.com/meet-encora-x1)*
 
 
@@ -114,7 +114,7 @@ Es un dispositivo que se coloca en la muñeca y está diseñado para ayudar a pe
 ### Artículo 1: A Wearable Internet of Things-Based Device for the Quantitative Assessment of Hand Tremor
 Es un dispositivo portátil basado en IoT diseñado para medir y evaluar de manera cuantitativa el temblor en las manos. Se relaciona con nuestro proyecto porque ambos utilizan tecnología wearable e IoT para registrar el temblor, aunque nuestra propuesta se enfoca en presentar los datos en una pantalla local de forma económica y accesible para el usuario. ([10](#referencia-10))
 
-![Prototipo del dispositivo del proyecto ELENA, con carcasa impresa en 3D, pantalla integrada y sensor colocado sobre un guante](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225918.png)  
+![Prototipo del dispositivo del proyecto ELENA, con carcasa impresa en 3D, pantalla integrada y sensor colocado sobre un guante](../../Recursos/Art%C3%ADculos%20cient%C3%ADficos/Captura%20de%20pantalla%202026-09-02%20225918.png)\
 *Figura 10. Prototipo del dispositivo del proyecto ELENA, con carcasa impresa en 3D, pantalla integrada y sensor colocado sobre un guante. Fuente: Sensors, vía [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12074293/)*
 
 ---
@@ -122,7 +122,7 @@ Es un dispositivo portátil basado en IoT diseñado para medir y evaluar de mane
 ### Artículo 2: A-WEAR Bracelet for Detection of Hand Tremor and Bradykinesia in Parkinson's Patients
 Es una pulsera orientada a la detección del temblor de mano y la bradicinesia en pacientes con Parkinson. Se relaciona con nuestro proyecto porque utiliza el formato de pulsera para la captación del movimiento, diferenciándose en que nuestro enfoque se centra en monitorear y mostrar la información del temblor en tiempo real sin abarcar otros síntomas motores complejos. ([11](#referencia-11))
 
-![Componentes electrónicos de la pulsera A-WEAR: módulo de memoria microSD, módulo inercial, placa base y alimentación con baterías CR2032](../../Recursos/Captura%20de%20pantalla%202026-09-02%20225927.png)  
+![Componentes electrónicos de la pulsera A-WEAR: módulo de memoria microSD, módulo inercial, placa base y alimentación con baterías CR2032](../../Recursos/Art%C3%ADculos%20cient%C3%ADficos/Captura%20de%20pantalla%202026-09-02%20225927.png)\
 *Figura 11. Componentes electrónicos de la pulsera A-WEAR: módulo de memoria microSD, módulo inercial, placa base y alimentación con baterías CR2032. Fuente: Sensors, vía [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7867124/)*
 
 ---
@@ -130,7 +130,7 @@ Es una pulsera orientada a la detección del temblor de mano y la bradicinesia e
 ### Artículo 3: Wearable Devices for Assessment of Tremor
 Es un estudio/desarrollo enfocado en revisar y emplear dispositivos portátiles para la evaluación general del temblor. Se relaciona con nuestro proyecto porque comparte la meta de evaluar el temblor mediante wearables, sirviendo como antecedente para respaldar el uso de sensores en la muñeca para el monitoreo del paciente. ([12](#referencia-12))
 
-![Señales EMG de músculos flexor y extensor, su análisis espectral y el sistema portátil conectado al teléfono móvil](../../Recursos/Captura%20de%20pantalla%202026-09-02%20230025.png)  
+![Señales EMG de músculos flexor y extensor, su análisis espectral y el sistema portátil conectado al teléfono móvil](../../Recursos/Art%C3%ADculos%20cient%C3%ADficos/Captura%20de%20pantalla%202026-09-02%20230025.png)\
 *Figura 12. Señales EMG de músculos flexor y extensor, su análisis espectral y el sistema portátil conectado al teléfono móvil. Fuente: Frontiers in Neurology, vía [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8226078/)*
 
 

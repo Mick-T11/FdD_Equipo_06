@@ -1,1 +1,1 @@
-![Estructura de Funciones](../../Recursos/Estructura_funciones.png)
+![Estructura de Funciones](../../Recursos/Im%C3%A1genes/Estructura_funciones.png)

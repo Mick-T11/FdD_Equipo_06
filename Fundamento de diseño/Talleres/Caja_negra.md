@@ -1,1 +1,1 @@
-![Caja Negra](../../Recursos/Caja_negra.jpeg)
+![Caja Negra](../../Recursos/Im%C3%A1genes/Caja_negra.jpeg)

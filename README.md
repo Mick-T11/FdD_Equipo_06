@@ -34,7 +34,7 @@ Partimos de una pregunta de diseño: **¿cómo construir una herramienta portát
 | **Módulo mecánico** | Bocetos, geometría y archivos del diseño de la pulsera | [Diseño mecánico](Proyecto/M%C3%B3duloMec%C3%A1nico) |
 | **Módulo electrónico** | Esquemas y documentación de los componentes | [Electrónica](Proyecto/M%C3%B3duloElectr%C3%B3nico) |
 | **Módulo de software** | Carpeta destinada al código y su documentación | [Software](Proyecto/M%C3%B3duloSoftware) |
-| **Recursos** | Imágenes, presentaciones y material de apoyo | [Ver recursos](Recursos) |
+| **Recursos** | Imágenes y material bibliográfico y técnico | [Ver recursos](Recursos) |
 
 ## Arquitectura del prototipo
 
